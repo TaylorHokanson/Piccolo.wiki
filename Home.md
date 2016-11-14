@@ -12,6 +12,8 @@ I had to do the following to make this work:
 
 2. Use that to set the port
 
+3. Plug in bricked Pro Micro
+
 3. Install a switch between RST and GND
 
 4. Hit the switch twice during a sketch upload
